@@ -1,0 +1,15 @@
+# ------------------------------
+# NODE MODULES (Frontend & Backend)
+# ------------------------------
+frontend/node_modules/
+backend/node_modules/
+
+# ------------------------------
+# ENVIRONMENT FILES
+# ------------------------------
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+
+!backend/public/images/pets/.gitkeep
+!backend/public/images/users/.gitkeep
